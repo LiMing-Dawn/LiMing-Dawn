@@ -1,4 +1,6 @@
-<h1 align="center">Hi, I'm Dawn</h1>
+<p align="center">
+  <img src="assets/dawn.svg" width="100%" alt="Dawn — animated sunrise" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&center=true&vCenter=true&width=460&lines=Android+Native+Development;C%2FC%2B%2B+%26+LLVM;Reverse+Engineering;Always+Learning" alt="Android Native Development · C/C++ & LLVM · Reverse Engineering" />
@@ -11,6 +13,10 @@
 </p>
 
 ## About me
+
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Developer terminal" />
+</p>
 
 I'm interested in Android native development, low-level systems, reverse engineering and compiler toolchains. I enjoy exploring how software works and building practical developer tools.
 
@@ -42,6 +48,13 @@ Native Android C/C++ language intelligence for Xed-Editor, powered by clangd and
 | [obfuscator-ollvm](https://github.com/LiMing-Dawn/obfuscator-ollvm) | LLVM toolchains |
 | [Dobby](https://github.com/LiMing-Dawn/Dobby) | Native instrumentation |
 | [Zygisk-Il2CppDumper](https://github.com/LiMing-Dawn/Zygisk-Il2CppDumper) | IL2CPP research |
+
+## Contribution animation
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LiMing-Dawn/LiMing-Dawn/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/LiMing-Dawn/LiMing-Dawn/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" width="100%" />
+</picture>
 
 ---
 
